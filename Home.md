@@ -1,1 +1,1 @@
-Welcome to the site-constructor wiki!
+See Pages →
